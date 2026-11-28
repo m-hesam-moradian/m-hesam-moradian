@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:9D00FF,100:00FFF9&height=220&section=header&text=SAM%20MORADIAN&fontSize=58&fontColor=00FFF9&fontAlignY=36&animation=fadeIn&desc=SENIOR%20FULL-STACK%20ENGINEER%20%7C%20ML%20AND%20LLMOPS%20ARCHITECT&descAlignY=57&descSize=16&descColor=FF00EA" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:9D00FF,100:00FFF9&height=220&section=header&text=SAM%20MORADIAN&fontSize=58&fontColor=00FFF9&fontAlignY=36&animation=fadeIn&desc=FULL-STACK%20%26%20AI%20ENGINEER%20%7C%20TYPESCRIPT%20%C2%B7%20NEXT.JS%20%C2%B7%20NESTJS%20%C2%B7%20PYTORCH&descAlignY=57&descSize=16&descColor=FF00EA" width="100%"/>
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=00FFF9&center=true&vCenter=true&width=750&lines=%3E+building+autonomous+AI+agents...;%3E+engineering+full-stack+architectures...;%3E+pivoting+deep+learning+into+LLMOps...;%3E+orchestrating+production-grade+AI...)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=00FFF9&center=true&vCenter=true&width=780&lines=%3E+building+scalable+TypeScript+%26+Next.js+apps...;%3E+engineering+modular+Node.js+%26+NestJS+APIs...;%3E+shipping+Python+ML+pipelines+(PyTorch%2C+SHAP%2FLIME)...;%3E+automating+CI%2FCD+with+Docker%2C+Vitest+%26+Jest...)](https://git.io/typing-svg)
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00FFF9,50:9D00FF,100:FF00EA&height=4&section=header" width="100%"/>
 
@@ -29,16 +29,18 @@
 
 sam_moradian.exe
 
-🟣 ROLE         Senior Full-Stack Engineer | ML & LLMOps Architect
-🟣 MISSION      Bridging scalable web architecture with production-grade AI
-🟣 STACK        TypeScript · Python · Next.js · PyTorch · Node.js
-🟣 STATUS       Currently pivoting deep into LLMOps
+🟣 ROLE         Full-Stack & AI Engineer
+🟣 FOCUS        TypeScript · React · Next.js · Node.js · NestJS · Python ML
+🟣 EDUCATION    B.Sc. Computer Software Engineering (GPA 18.5/20 · German 1.5 / Anabin H+)
+🟣 RELOCATION   Ardabil, Iran -> Germany | EU Blue Card Eligible
 
-└─$ cat currently.log
+└─$ cat experience.log
 
-🔵 [BUILDING]     Autonomous AI agents, custom orchestration loops & LLM runtimes
-🔵 [LEARNING]     Advanced RAG · model eval infra · agentic coding workflows
-🔵 [PHILOSOPHY]   Ship fast. Type-safe end-to-end. Build systems that scale.
+🔵 [AI / ML]      Journal of Sustainable Energy Systems — ML pipelines (PyTorch, XGBoost, SHAP/LIME) & Flask API (<180 ms)
+🔵 [FULL-STACK]   The Million Project — 35+ Jest/RTL tests, Docker CI (25 -> 6 min), REST/tRPC/GraphQL & CouchDB
+🔵 [ENGINEERING]  Arman Pakhsh Sahand — 25+ React/Next.js UI components, Node.js/Express.js, Lighthouse 68 -> 89
+🔵 [PROJECTS]     TechAxon IAM (NestJS/CouchDB) · LernKino (Next.js 15) · ML Research Pipeline V2
+🔵 [LANGUAGES]    English (C1) · German (B1) · Turkish (C1) · Persian (Native)
 
 └─$ ▮
 ```
@@ -57,44 +59,45 @@ sam_moradian.exe
   <tr>
     <td align="center" width="33%">
       <b>⚡ Frontend Architecture</b><br><br>
-      <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs&theme=dark" /><br>
-      <img src="https://skillicons.dev/icons?i=tailwind,vue,html,css&theme=dark" /><br><br>
-      <img src="https://img.shields.io/badge/Radix_UI-0D1117?style=for-the-badge&logo=radixui&logoColor=00FFF9" />
-      <img src="https://img.shields.io/badge/Zod-0D1117?style=for-the-badge&logo=zod&logoColor=FF00EA" />
-      <img src="https://img.shields.io/badge/Three.js-0D1117?style=for-the-badge&logo=threedotjs&logoColor=9D00FF" />
+      <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind&theme=dark" /><br><br>
+      <img src="https://img.shields.io/badge/ShadCN_UI-0D1117?style=for-the-badge&logo=shadcnui&logoColor=00FFF9" />
+      <img src="https://img.shields.io/badge/Radix_UI-0D1117?style=for-the-badge&logo=radixui&logoColor=9D00FF" />
+      <img src="https://img.shields.io/badge/TanStack_Query-0D1117?style=for-the-badge&logo=reactquery&logoColor=FF00EA" />
+      <img src="https://img.shields.io/badge/Zod-0D1117?style=for-the-badge&logo=zod&logoColor=00FFF9" />
     </td>
     <td align="center" width="33%">
-      <b>🧠 Machine Learning & LLMOps</b><br><br>
+      <b>🧠 AI & Machine Learning</b><br><br>
       <img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,scikit&theme=dark" /><br><br>
-      <img src="https://img.shields.io/badge/Pandas-0D1117?style=for-the-badge&logo=pandas&logoColor=00FFF9" />
-      <img src="https://img.shields.io/badge/NumPy-0D1117?style=for-the-badge&logo=numpy&logoColor=FF00EA" />
-      <img src="https://img.shields.io/badge/LLMOps-0D1117?style=for-the-badge&logo=awslambda&logoColor=9D00FF" />
-      <img src="https://img.shields.io/badge/CNNs_%7C_LSTMs-0D1117?style=for-the-badge&logo=keras&logoColor=00FFF9" />
-      <img src="https://img.shields.io/badge/Transformers-0D1117?style=for-the-badge&logo=huggingface&logoColor=FF00EA" />
+      <img src="https://img.shields.io/badge/XGBoost-0D1117?style=for-the-badge&logo=python&logoColor=00FFF9" />
+      <img src="https://img.shields.io/badge/LightGBM-0D1117?style=for-the-badge&logo=python&logoColor=FF00EA" />
+      <img src="https://img.shields.io/badge/SHAP_%7C_LIME-0D1117?style=for-the-badge&logo=scikitlearn&logoColor=9D00FF" />
     </td>
     <td align="center" width="33%">
       <b>🔌 Backend & APIs</b><br><br>
-      <img src="https://skillicons.dev/icons?i=nodejs,express,graphql&theme=dark" /><br><br>
+      <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,flask,fastapi&theme=dark" /><br><br>
       <img src="https://img.shields.io/badge/tRPC-0D1117?style=for-the-badge&logo=trpc&logoColor=9D00FF" />
-      <img src="https://img.shields.io/badge/Apollo_GraphQL-0D1117?style=for-the-badge&logo=apollographql&logoColor=00FFF9" />
+      <img src="https://img.shields.io/badge/GraphQL-0D1117?style=for-the-badge&logo=graphql&logoColor=00FFF9" />
       <img src="https://img.shields.io/badge/REST_API-0D1117?style=for-the-badge&logo=json&logoColor=FF00EA" />
     </td>
   </tr>
   <tr>
     <td align="center" width="33%">
-      <b>🗄️ Databases & ORMs</b><br><br>
-      <img src="https://skillicons.dev/icons?i=postgres,mysql,prisma&theme=dark" /><br><br>
+      <b>🗄️ Databases</b><br><br>
+      <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis&theme=dark" /><br><br>
       <img src="https://img.shields.io/badge/Apache_CouchDB-0D1117?style=for-the-badge&logo=apachecouchdb&logoColor=9D00FF" />
+      <img src="https://img.shields.io/badge/SQL-0D1117?style=for-the-badge&logo=postgresql&logoColor=00FFF9" />
     </td>
     <td align="center" width="33%">
-      <b>⚙️ DevOps & Infra</b><br><br>
-      <img src="https://skillicons.dev/icons?i=docker,aws,gcp,git&theme=dark" /><br><br>
-      <img src="https://img.shields.io/badge/CI%2FCD-0D1117?style=for-the-badge&logo=githubactions&logoColor=00FFF9" />
+      <b>⚙️ DevOps & CI/CD</b><br><br>
+      <img src="https://skillicons.dev/icons?i=docker,git&theme=dark" /><br><br>
+      <img src="https://img.shields.io/badge/Traefik-0D1117?style=for-the-badge&logo=traefikproxy&logoColor=00FFF9" />
+      <img src="https://img.shields.io/badge/CI%2FCD-0D1117?style=for-the-badge&logo=githubactions&logoColor=FF00EA" />
     </td>
     <td align="center" width="33%">
-      <b>⛓️ Web3 & Other</b><br><br>
-      <img src="https://skillicons.dev/icons?i=cpp,solidity&theme=dark" /><br><br>
-      <img src="https://img.shields.io/badge/Smart_Contracts-0D1117?style=for-the-badge&logo=ethereum&logoColor=FF00EA" />
+      <b>🧪 Testing & Languages</b><br><br>
+      <img src="https://skillicons.dev/icons?i=jest,vitest&theme=dark" /><br><br>
+      <img src="https://img.shields.io/badge/React_Testing_Library-0D1117?style=for-the-badge&logo=testinglibrary&logoColor=FF00EA" />
+      <img src="https://img.shields.io/badge/EN_C1_%C2%B7_DE_B1-0D1117?style=for-the-badge&logo=googletranslate&logoColor=00FFF9" />
     </td>
   </tr>
 </table>
