@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:9D00FF,100:00FFF9&height=220&section=header&text=SAM%20MORADIAN&fontSize=58&fontColor=00FFF9&fontAlignY=36&animation=fadeIn&desc=FULL-STACK%20%26%20AI%20ENGINEER%20%7C%20TYPESCRIPT%20%C2%B7%20NEXT.JS%20%C2%B7%20NESTJS%20%C2%B7%20PYTORCH&descAlignY=57&descSize=16&descColor=FF00EA" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:9D00FF,100:00FFF9&height=220&section=header&text=SAM%20MORADIAN&fontSize=58&fontColor=00FFF9&fontAlignY=36&animation=fadeIn&desc=FULL-STACK%20AI%20ENGINEER%20%7C%20TYPESCRIPT%20%C2%B7%20NEXT.JS%20%C2%B7%20NESTJS%20%C2%B7%20PYTORCH&descAlignY=57&descSize=16&descColor=FF00EA" width="100%"/>
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=00FFF9&center=true&vCenter=true&width=780&lines=%3E+building+scalable+TypeScript+%26+Next.js+apps...;%3E+engineering+modular+Node.js+%26+NestJS+APIs...;%3E+shipping+Python+ML+pipelines+(PyTorch%2C+SHAP%2FLIME)...;%3E+automating+CI%2FCD+with+Docker%2C+Vitest+%26+Jest...)](https://git.io/typing-svg)
 
@@ -119,7 +119,7 @@ sam_moradian.exe
 
 <br><br>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=m-hesam-moradian&theme=react-dark&hide_border=true&bg_color=0D1117&color=00FFF9&line=FF00EA&point=FFFFFF&area=true&area_color=9D00FF" width="95%"/>
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=m-hesam-moradian&theme=react-dark&hide_border=true&bg_color=0D1117&color=00FFF9&line=FF00EA&point=FFFFFF&area=true&area_color=9D00FF" width="95%"/>
 
 </div>
 
